@@ -1,0 +1,84 @@
+﻿  Bank System.cpp
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsString.h(40,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsString.h(45,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsString.h(57,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsString.h(194,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsString.h(325,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsString.h(373,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsBankClient.h(207,12): warning C4240: nonstandard extension used: access to 'clsBankClient::stTrnsferLogRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsBankClient.h(153,12):
+      see declaration of 'clsBankClient::stTrnsferLogRecord'
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsBankClient.h(29,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsBankClient.h(163,39): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsBankClient.h(164,48): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsBankClient.h(165,49): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsBankClient.h(422,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsBankClient.h(435,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsInputValidate.h(115,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsInputValidate.h(120,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsUtil.h(64,5): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsUser.h(198,12): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'Bank%20System.cpp')
+      C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsUser.h(26,12):
+      see declaration of 'clsUser::stLoginRegisterRecord'
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsAddNewClientScreen.h(30,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsUpdateClientScreen.h(46,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsTotalBalancesScreen.h(57,82): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsTransferScreen.h(44,51): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsTransferScreen.h(49,53): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsCurrency.h(27,17): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsUpdateCurrencyRateScreen.h(17,52): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsCurrencyCalculatorScreen.h(17,51): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsBankClient.h(377,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsBankClient.h(439,1): warning C4715: 'clsBankClient::Withdraw': not all control paths return a value
+C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\clsUser.h(360,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  Bank System.vcxproj -> C:\Users\DELL\OneDrive\Desktop\full stack road map\OOP as it Should Be (Applications)\Bank System\x64\Debug\Bank System.exe
